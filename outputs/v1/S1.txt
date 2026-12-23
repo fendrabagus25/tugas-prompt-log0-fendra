@@ -1,0 +1,19 @@
+Berikut adalah data log tersebut yang telah diubah ke format JSON. Format ini menggunakan pendekatan umum di mana metadata (timestamp, level, source) dipisahkan dari isi pesan error agar mudah dibaca oleh mesin (machine-readable).
+
+```json
+{
+  "timestamp": "2015-08-20T17:14:11.414",
+  "level": "WARN",
+  "logger": "NIOServerCxn.Factory:0.0.0.0/0.0.0.0:2181:NIOServerCnxn@354",
+  "message": "Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running",
+  "exception_details": {
+    "type": "java.io.IOException",
+    "message": "ZooKeeperServer not running",
+    "context": {
+      "source_component": "NIOServerCxn.Factory",
+      "address": "0.0.0.0/0.0.0.0:2181"
+    }
+  },
+  "raw_log_line": "2015-08-20 17:14:11,414 - WARN  [NIOServerCxn.Factory:0.0.0.0/0.0.0.0:2181:NIOServerCnxn@354] - Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running"
+}
+```

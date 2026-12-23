@@ -1,0 +1,67 @@
+[
+  {
+    "id": "S1",
+    "jenis": "normal",
+    "sumber": "Zookeeper_2k.log baris 624",
+    "log": "2015-08-20 17:14:11,414 - WARN  [NIOServerCxn.Factory:0.0.0.0/0.0.0.0:2181:NIOServerCnxn@354] - Exception causing close of session 0x0 due to java.io.IOException: ZooKeeperServer not running",
+    "expected": {
+      "timestamp": "2015-08-20T17:14:11",
+      "level": "WARN",
+      "service": "NIOServerCnxn",
+      "error_code": "IOException",
+      "retryable": true
+    }
+  },
+  {
+    "id": "S2",
+    "jenis": "normal",
+    "sumber": "Zookeeper_2k.log baris 542",
+    "log": "2015-07-30 17:55:26,200 - WARN  [WorkerSender[myid=1]:QuorumCnxManager@368] - Cannot open channel to 2 at election address /10.10.34.12:3888",
+    "expected": {
+      "timestamp": "2015-07-30T17:55:26",
+      "level": "WARN",
+      "service": "QuorumCnxManager",
+      "error_code": null,
+      "retryable": true
+    }
+  },
+  {
+    "id": "S3",
+    "jenis": "normal",
+    "sumber": "Zookeeper_2k.log baris 501",
+    "log": "2015-07-29 21:34:45,452 - INFO  [CommitProcessor:1:ZooKeeperServer@595] - Established session 0x14ed93111f20027 with negotiated timeout 10000 for client /10.10.34.13:37177",
+    "expected": {
+      "timestamp": "2015-07-29T21:34:45",
+      "level": "INFO",
+      "service": "ZooKeeperServer",
+      "error_code": null,
+      "retryable": false
+    }
+  },
+  {
+    "id": "S4",
+    "jenis": "edge: ERROR tanpa kode error dan pesan terpotong",
+    "sumber": "Zookeeper_2k.log baris 506",
+    "log": "2015-07-29 23:44:28,903 - ERROR [CommitProcessor:1:NIOServerCnxn@180] - Unexpected Exception:",
+    "expected": {
+      "timestamp": "2015-07-29T23:44:28",
+      "level": "ERROR",
+      "service": "NIOServerCnxn",
+      "error_code": null,
+      "retryable": false
+    }
+  },
+  {
+    "id": "S5",
+    "jenis": "edge: thread bertingkat dan alamat IPv6",
+    "sumber": "Zookeeper_2k.log baris 1",
+    "log": "2015-07-29 17:41:44,747 - INFO  [QuorumPeer[myid=1]/0:0:0:0:0:0:0:0:2181:FastLeaderElection@774] - Notification time out: 3200",
+    "expected": {
+      "timestamp": "2015-07-29T17:41:44",
+      "level": "INFO",
+      "service": "FastLeaderElection",
+      "error_code": null,
+      "retryable": true
+    }
+  }
+]

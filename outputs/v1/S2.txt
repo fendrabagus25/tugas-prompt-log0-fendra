@@ -1,0 +1,14 @@
+Berikut adalah representasi log tersebut dalam format JSON. Format ini memisahkan timestamp, level log, sumber (source), pesan utama (message), dan detail error sebagai objek terpisah untuk memudahkan parsing.
+
+```json
+{
+  "timestamp": "2015-07-30T17:55:26.200",
+  "level": "WARN",
+  "source": "WorkerSender[myid=1]:QuorumCnxManager@368",
+  "message": "Cannot open channel to 2 at election address /10.10.34.12:3888"
+}
+```
+
+**Catatan Konversi:**
+*   **Timestamp**: Format waktu diubah ke standar ISO 8601 dengan menambahkan 'T' dan mengganti koma desimal menjadi titik agar sesuai dengan standar JSON.
+*   **Whitespace**: Spasi sebelum dan sesudah tanda pisah `-` di bagian `timestamp - level` telah disesuaikan untuk struktur JSON yang rapi, namun makna teks tetap dipertahankan.

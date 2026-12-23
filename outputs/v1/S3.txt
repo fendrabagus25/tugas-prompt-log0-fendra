@@ -1,0 +1,8 @@
+```json
+{
+  "timestamp": "2015-07-29 21:34:45,452",
+  "level": "INFO",
+  "source": "CommitProcessor:1:ZooKeeperServer@595",
+  "message": "Established session 0x14ed93111f20027 with negotiated timeout 10000 for client /10.10.34.13:37177"
+}
+```

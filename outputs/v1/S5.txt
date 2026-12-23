@@ -1,0 +1,9 @@
+```json
+{
+  "timestamp": "2015-07-29 17:41:44,747",
+  "level": "INFO",
+  "category": "QuorumPeer[myid=1]/0:0:0:0:0:0:0:0:2181",
+  "component": "FastLeaderElection@774",
+  "message": "Notification time out: 3200"
+}
+```

@@ -1,0 +1,7 @@
+{
+"timestamp": "2015-07-29T17:41:44",
+"level": "INFO",
+"service": "QuorumPeer",
+"error_code": null,
+"retryable": false
+}

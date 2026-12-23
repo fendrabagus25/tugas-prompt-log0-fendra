@@ -1,0 +1,14 @@
+Konversikan satu baris log server di dalam delimiter """ menjadi satu objek JSON.
+
+Skema output (tepat 5 key, tanpa key tambahan):
+- "timestamp": string "YYYY-MM-DDTHH:MM:SS"; milidetik dibuang; jangan menambah zona waktu jika log tidak menyebutkannya
+- "level": salah satu dari "DEBUG", "INFO", "WARN", "ERROR", "FATAL"
+- "service": string, nama kelas tepat sebelum tanda "@" (tanpa nama thread dan tanpa bagian sebelum tanda "$")
+- "error_code": string nama exception Java tanpa nama paket, atau null
+- "retryable": boolean; true hanya untuk gangguan sementara (timeout, koneksi gagal/terputus, server belum siap)
+
+Keluarkan hanya objek JSON, tanpa penjelasan dan tanpa markdown.
+
+"""
+{LOG}
+"""
