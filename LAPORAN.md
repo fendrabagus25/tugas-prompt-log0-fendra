@@ -2,7 +2,7 @@
 
 Nama: Fendra Bagus Setiawan  
 NIM: 312310678  
-Teknik Informatika, Universitas Pelita Bangsa
+Teknik Informatika, Universitas Pelita Bangsa 
 
 Model: qwen3.5:9b  
 Waktu pengujian: 2026-12-23T12:46:25
@@ -60,7 +60,7 @@ Ubah log berikut menjadi JSON.
 
 {LOG}
 ~~~~
-![v1](gambar/Screenshot%202026-12-23%20125038.png)
+
 ### V2 +Struktur & skema
 
 ~~~~text
@@ -79,7 +79,7 @@ Keluarkan hanya objek JSON, tanpa penjelasan dan tanpa markdown.
 {LOG}
 """
 ~~~~
-![v2](gambar/Screenshot%202026-12-23%20125059.png)
+
 ### V3 +Role & few-shot
 
 ~~~~text
@@ -117,7 +117,7 @@ Sekarang konversikan:
 {LOG}
 """
 ~~~~
-![v3](gambar/Screenshot%202026-12-23%20125115.png)
+
 ### V4 +Verifikasi & temp 0.0
 
 ~~~~text
@@ -166,11 +166,11 @@ Sekarang konversikan:
 {LOG}
 """
 ~~~~
-![v4](gambar/Screenshot%202026-12-23%20125129.png)
-## 3. Output mentah LLM
-![v1,s1-s5](gambar/Screenshot%202026-12-23%20125150.png)
-### V1 - S1
 
+## 3. Output mentah LLM
+
+### V1 - S1
+![v1-s1](gambar/Screenshot%202026-12-23%20125038.png)
 lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 ~~~~text
@@ -197,7 +197,7 @@ Berikut adalah data log tersebut yang telah diubah ke format JSON. Format ini me
 
 
 ### V1 - S2
-
+![v1-s2](gambar/Screenshot%202026-12-23%20125059.png)
 lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 ~~~~text
@@ -219,7 +219,7 @@ Berikut adalah representasi log tersebut dalam format JSON. Format ini memisahka
 
 
 ### V1 - S3
-
+![v1-s3](gambar/Screenshot%202026-12-23%20125115.png)
 lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 ~~~~text
@@ -235,7 +235,7 @@ lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 
 ### V1 - S4
-
+![v1-s4](gambar/Screenshot%202026-12-23%20125129.png)
 lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 ~~~~text
@@ -251,7 +251,7 @@ lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 
 ### V1 - S5
-
+![v1-s5](gambar/Screenshot%202026-12-23%20125150.png)
 lolos json.loads: tidak; skema: tidak; field benar: 0/5
 
 ~~~~text
